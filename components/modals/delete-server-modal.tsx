@@ -25,7 +25,7 @@ export const DeleteServerModal = () => {
     const { isOpen, onClose, type, data } = useModal();
     const router = useRouter()
 
-    const isModalopen = isOpen && type === "deleteServer";
+    const isModalOpen = isOpen && type === "deleteServer";
     const { server } = data
 
   const [isLoading, setIsLoading] = useState(false);
@@ -47,7 +47,7 @@ export const DeleteServerModal = () => {
     };
 
     return (
-        <Dialog open={isModalopen} onOpenChange={onClose}>
+        <Dialog open={isModalOpen} onOpenChange={onClose}>
             <DialogContent className="bg-white text-black p-0 overflow-hidden">
                 <DialogHeader className="pt-8 px-6">
                     <DialogTitle className="text-2xl text-center font-bold">
